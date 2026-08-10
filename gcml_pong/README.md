@@ -63,6 +63,15 @@ Run a short training/rollout (e.g. 1000 steps smoke test):
 python -m gcml_pong.run --steps 1000
 ```
 
+### GPU training (Kaggle / Google Colab)
+
+A ready-to-run, GPU-accelerated notebook is included: **`GCML_Pong_GPU_Training.ipynb`**. It works on both **Kaggle** (GPU) and **Google Colab** (Runtime -> Change runtime type -> T4 GPU). It clones the repo, installs dependencies, auto-detects CUDA, trains via `run.py`, and plots the intrinsic / rally metrics.
+
+- **In this repo:** open `GCML_Pong_GPU_Training.ipynb` in Kaggle/Colab.
+- **Directly in Colab** (after pushing to GitHub): `https://colab.research.google.com/github/robjlyons/GCML/blob/main/gcml_pong/GCML_Pong_GPU_Training.ipynb`
+- Set `TOTAL_STEPS` (e.g. `30000` for a demo, `200000+` for meaningful learning) and optionally enable `ENABLE_MUTATION` for the control-inversion adaptivity test.
+- Checkpoints and `logs/metrics.jsonl` are saved to `/content` (Colab) or `/kaggle/working` (Kaggle).
+
 Run with selected intrinsic signals:
 
 ```bash

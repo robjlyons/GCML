@@ -1,0 +1,6 @@
+torch>=2.1
+gymnasium[atari]>=0.29
+ale-py>=0.8
+opencv-python-headless
+numpy>=1.24
+tqdm

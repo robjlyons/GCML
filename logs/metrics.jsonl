@@ -1,0 +1,2 @@
+{"step": 2305, "episode": 2, "episode_reward": -20.0, "episode_length": 1322, "opponent_points": 21, "intrinsic_total": 133.1212847706471, "goal_ema": 0.005017817275866259, "progress_ema": 0.0, "num_states": 3, "num_transitions": 0, "epsilon": 0.98905125}
+{"step": 50092, "episode": 51, "episode_reward": -21.0, "episode_length": 801, "opponent_points": 21, "intrinsic_total": 200.65009990010026, "goal_ema": 0.006275331424546173, "progress_ema": 0.0, "num_states": 3, "num_transitions": 0, "epsilon": 0.762063}
